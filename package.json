@@ -21,7 +21,7 @@
     "db:restore": "RUN_RESTORE=1 node scripts/restore-neon.mjs"
   },
   "dependencies": {
-    "@ai-sdk/gateway": "^3.0.133",
+    "@ai-sdk/gateway": "^4.0.162",
     "@auth/drizzle-adapter": "^1.11.2",
     "@base-ui/react": "^1.5.0",
     "@dnd-kit/core": "^6.3.1",
